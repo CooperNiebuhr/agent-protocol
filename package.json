@@ -1,5 +1,5 @@
 {
-  "name": "@operator/protocol",
+  "name": "agent-runtime-types",
   "version": "0.1.0",
   "description": "Shared wire-format types for the Operator brokered runtime",
   "type": "module",
